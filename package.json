@@ -1,0 +1,38 @@
+{
+  "name": "after-stock-ecosystem",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "description": "After Stock e-commerce storefront and smart inventory admin panel.",
+  "scripts": {
+    "dev": "concurrently \"npm:dev:server\" \"npm:dev:client\"",
+    "dev:server": "nodemon server/index.js",
+    "dev:client": "vite --config client/vite.config.mjs --host 0.0.0.0",
+    "build": "vite build --config client/vite.config.mjs",
+    "start": "node server/index.js",
+    "db:init": "node server/scripts/init-db.js",
+    "seed": "node server/scripts/seed.js"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^7.2.0",
+    "html5-qrcode": "^2.3.8",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.13.1",
+    "qrcode": "^1.5.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "vite": "^5.4.11"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0",
+    "nodemon": "^3.1.7"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
